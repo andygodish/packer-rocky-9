@@ -2,6 +2,7 @@
 set -euo pipefail
 
 dnf upgrade --refresh -y
+dnf install -y nfs-utils
 install -d -m 0755 /etc/packer-rocky-9
 install -m 0644 /tmp/packer-rocky-9-version.txt /etc/packer-rocky-9/version.txt
 rm -f /tmp/packer-rocky-9-version.txt
